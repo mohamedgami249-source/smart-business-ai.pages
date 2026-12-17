@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="نظام حجز عيادات تجريبي — Smart Business AI">
+  <meta name="theme-color" content="#080b14">
+  <title>نظام حجز عيادات تجريبي | Smart Business AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="clinic.css">
+</head>
+<body>
+
+<!-- الهيدر -->
+<header class="clinic-header">
+  <a class="brand" href="index.html" aria-label="العودة للموقع الرئيسي">
+    <span class="brand-mark">S<span>B</span></span>
+    <span class="brand-text"><b>Smart Business</b><small>AI & Digital Solutions</small></span>
+  </a>
+  <a class="back-link" href="index.html">← العودة للموقع</a>
+</header>
+
+<!-- شريط التنبيه التجريبي -->
+<div class="demo-banner">
+  ⚠️ هذا نظام حجز تجريبي توضيحي — الأطباء والمواعيد وهمية ولا تتم أي عملية حجز حقيقية.
+</div>
+
+<main class="clinic-main">
+  <section class="clinic-hero">
+    <div class="eyebrow"><i></i> نموذج تجريبي 02</div>
+    <h1>نظام حجز <em>عيادات</em> تجريبي</h1>
+    <p>واجهة تفاعلية لاختيار التخصص والطبيب والموعد — مثال توضيحي لما يمكن بناؤه لعيادتك.</p>
+  </section>
+
+  <!-- الخطوات -->
+  <div class="booking-steps" aria-label="خطوات الحجز">
+    <div class="step-item active" data-step="1"><span>1</span><p>التخصص</p></div>
+    <div class="step-item" data-step="2"><span>2</span><p>الطبيب</p></div>
+    <div class="step-item" data-step="3"><span>3</span><p>الموعد</p></div>
+    <div class="step-item" data-step="4"><span>4</span><p>التأكيد</p></div>
+  </div>
+
+  <!-- لوحة الحجز -->
+  <div class="booking-panel">
+
+    <!-- الخطوة 1: التخصص -->
+    <section class="booking-step" id="step-1">
+      <h2>اختر التخصص</h2>
+      <div class="specialty-grid" id="specialty-grid">
+        <!-- تُولّد بواسطة JS -->
+      </div>
+    </section>
+
+    <!-- الخطوة 2: الطبيب -->
+    <section class="booking-step" id="step-2" hidden>
+      <h2>اختر الطبيب</h2>
+      <div class="doctor-grid" id="doctor-grid"></div>
+      <button class="btn secondary back-step" type="button" data-back="1">→ رجوع للتخصصات</button>
+    </section>
+
+    <!-- الخطوة 3: الموعد -->
+    <section class="booking-step" id="step-3" hidden>
+      <h2>اختر اليوم والوقت</h2>
+      <div class="date-row" id="date-row"></div>
+      <div class="time-grid" id="time-grid"></div>
+      <button class="btn secondary back-step" type="button" data-back="2">→ رجوع للأطباء</button>
+    </section>
+
+    <!-- الخطوة 4: التأكيد -->
+    <section class="booking-step" id="step-4" hidden>
+      <h2>تأكيد الحجز</h2>
+      <div class="summary-card" id="summary-card"></div>
+      <form class="patient-form" id="patient-form">
+        <label>الاسم بالكامل
+          <input name="name" type="text" required placeholder="اكتب اسمك">
+        </label>
+        <label>رقم الهاتف
+          <input name="phone" type="tel" required inputmode="tel" placeholder="01xxxxxxxxx">
+        </label>
+        <label>ملاحظات (اختياري)
+          <textarea name="notes" rows="2" placeholder="أي تفاصيل تود إخبار الطبيب بها"></textarea>
+        </label>
+        <button class="btn primary" type="submit">تأكيد الحجز (تجريبي) <span>←</span></button>
+      </form>
+      <button class="btn secondary back-step" type="button" data-back="3">→ رجوع للمواعيد</button>
+    </section>
+
+    <!-- رسالة النجاح -->
+    <section class="booking-success" id="booking-success" hidden>
+      <div class="success-icon">✓</div>
+      <h2>تم تجهيز طلب الحجز!</h2>
+      <p>هذا نظام تجريبي — يمكن ربط الزر التالي بواتساب أو نظام إدارة العيادة.</p>
+      <div class="summary-card" id="success-summary"></div>
+      <div class="success-actions">
+        <button class="btn primary" type="button" id="new-booking-btn">حجز موعد جديد</button>
+        <a class="btn secondary" href="index.html">العودة للموقع</a>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<!-- الفوتر -->
+<footer class="clinic-footer">
+  <p>© <span id="year"></span> Smart Business AI — نموذج تجريبي توضيحي.</p>
+  <a href="index.html">العودة للموقع الرئيسي</a>
+</footer>
+
+<script src="clinic.js"></script>
+</body>
+</html>

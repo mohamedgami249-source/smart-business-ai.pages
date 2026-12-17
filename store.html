@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="متجر إلكتروني تجريبي — Smart Business AI">
+  <meta name="theme-color" content="#080b14">
+  <title>متجر إلكتروني تجريبي | Smart Business AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="store.css">
+</head>
+<body>
+
+<!-- شريط علوي -->
+<header class="store-header">
+  <a class="brand" href="index.html" aria-label="العودة للموقع الرئيسي">
+    <span class="brand-mark">S<span>B</span></span>
+    <span class="brand-text"><b>Smart Business</b><small>AI & Digital Solutions</small></span>
+  </a>
+
+  <div class="store-search">
+    <input type="search" id="search-input" placeholder="ابحث عن منتج..." aria-label="بحث">
+  </div>
+
+  <div class="store-actions">
+    <a class="back-link" href="index.html">← العودة للموقع</a>
+    <button class="cart-btn" id="cart-btn" type="button" aria-label="فتح السلة">
+      🛒 <span id="cart-count">0</span>
+    </button>
+  </div>
+</header>
+
+<!-- شريط تنبيه تجريبي -->
+<div class="demo-banner">
+  ⚠️ هذا متجر تجريبي توضيحي — المنتجات والأسعار وهمية ولا تتم أي عملية شراء حقيقية.
+</div>
+
+<main class="store-main">
+  <!-- عنوان الصفحة -->
+  <section class="store-hero">
+    <div class="eyebrow"><i></i> نموذج تجريبي 01</div>
+    <h1>متجر إلكتروني <em>تجريبي</em></h1>
+    <p>واجهة عرض منتجات وسلة شراء مبدئية — مثال توضيحي لما يمكن بناؤه لمشروعك.</p>
+  </section>
+
+  <!-- الفئات -->
+  <section class="categories" aria-label="فئات المنتجات">
+    <button class="cat-btn active" data-category="all">الكل</button>
+    <button class="cat-btn" data-category="electronics">إلكترونيات</button>
+    <button class="cat-btn" data-category="home">المنزل</button>
+    <button class="cat-btn" data-category="fashion">أزياء</button>
+    <button class="cat-btn" data-category="accessories">إكسسوارات</button>
+  </section>
+
+  <!-- شبكة المنتجات -->
+  <section class="products-section">
+    <div class="products-grid" id="products-grid">
+      <!-- يتم توليد المنتجات بواسطة JavaScript -->
+    </div>
+    <p class="empty-state" id="empty-state" hidden>لا توجد منتجات مطابقة لبحثك.</p>
+  </section>
+</main>
+
+<!-- السلة الجانبية -->
+<aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+  <div class="cart-header">
+    <h2>سلة التسوق</h2>
+    <button class="cart-close" id="cart-close" type="button" aria-label="إغلاق السلة">✕</button>
+  </div>
+  <div class="cart-items" id="cart-items">
+    <!-- عناصر السلة تُولّد بواسطة JS -->
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>الإجمالي</span>
+      <b id="cart-total">0 ج.م</b>
+    </div>
+    <button class="btn primary checkout-btn" id="checkout-btn" type="button">
+      إتمام الطلب (تجريبي) <span>←</span>
+    </button>
+    <p class="cart-note">هذا متجر تجريبي — لن تتم أي عملية دفع فعلية.</p>
+  </div>
+</aside>
+
+<!-- خلفية معتمة عند فتح السلة -->
+<div class="cart-overlay" id="cart-overlay"></div>
+
+<!-- إشعار Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- الفوتر -->
+<footer class="store-footer">
+  <p>© <span id="year"></span> Smart Business AI — نموذج تجريبي توضيحي.</p>
+  <a href="index.html">العودة للموقع الرئيسي</a>
+</footer>
+
+<script src="store.js"></script>
+</body>
+</html>
